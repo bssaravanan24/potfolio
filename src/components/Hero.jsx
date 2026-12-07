@@ -6,7 +6,7 @@ import './Hero.css'
 
 const Hero = () => {
   const [currentRole, setCurrentRole] = useState(0)
-  const roles = ['React Developer', 'Frontend Engineer', 'Fullstack Engineer']
+  const roles = ['React Developer', 'Frontend Developer', 'Frontend Developer']
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -23,9 +23,8 @@ const Hero = () => {
   }
 
   const quickStats = [
-    { icon: <FaCalendar />, value: '8+', label: 'Years Experience' },
-    { icon: <SiReact />, value: '30+', label: 'Fullstack Projects' },
-    { icon: <FaMobileAlt />, value: '8+', label: 'Mobile Apps' },
+    { icon: <FaCalendar />, value: 'Hands-on ', label: 'Experience' },
+    { icon: <SiReact />, value: '10+', label: 'Frontend Projects' },
     { icon: <FaTasks />, value: '5+', label: 'Industries' }
   ]
 
@@ -45,7 +44,7 @@ const Hero = () => {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
             >
-              <span className="title-part-1">Senior</span>
+              <span className="title-part-1">Junior</span>
               <span className="title-part-2 typing-animation">{roles[currentRole]}</span>
             </motion.span>
             <motion.span 
@@ -54,7 +53,7 @@ const Hero = () => {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              Building Scalable Web & Mobile Applications
+              Building Scalable Web Applications & Crafting Seamless User Experiences
             </motion.span>
           </h1>
           <motion.p 
@@ -63,7 +62,7 @@ const Hero = () => {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.6 }}
           >
-            Expert in Full Stack Development • Building React & Next.js frontend • Modern Web Solutions
+            Expert in Frontend Development • Building React & JavaScript frontend • Modern Web Solutions
           </motion.p>
 
           {/* Contact Links */}
@@ -74,7 +73,7 @@ const Hero = () => {
             transition={{ duration: 0.8, delay: 0.7 }}
           >
             <motion.a 
-              href="mailto:yudantararyan09@gmail.com"
+              href="mailto:saravananbalu2408@gmail.com"
               className="contact-link-hero"
               whileHover={{ scale: 1.05, y: -2 }}
               whileTap={{ scale: 0.95 }}
@@ -82,7 +81,7 @@ const Hero = () => {
               <SiGmail />
             </motion.a>
             <motion.a 
-              href="https://www.linkedin.com/in/ryan-yudantara-4188643a8/" 
+              href="https://www.linkedin.com/in/bs-saravanan" 
               target="_blank" 
               rel="noopener noreferrer"
               className="contact-link-hero"
@@ -92,7 +91,7 @@ const Hero = () => {
               <SiLinkedin />
             </motion.a>
             <motion.a 
-              href="https://github.com/luukogod" 
+              href="https://github.com/bssaravanan24" 
               target="_blank" 
               rel="noopener noreferrer"
               className="contact-link-hero"
@@ -101,16 +100,7 @@ const Hero = () => {
             >
               <SiGithub />
             </motion.a>
-            <motion.a 
-              href="https://t.me/lorine93s" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="contact-link-hero"
-              whileHover={{ scale: 1.05, y: -2 }}
-              whileTap={{ scale: 0.95 }}
-            >
-              <SiTelegram />
-            </motion.a>
+      
           </motion.div>
 
           {/* Quick Stats */}

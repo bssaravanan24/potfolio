@@ -24,7 +24,7 @@ const Services = () => {
     },
     {
       icon: <SiNodedotjs />,
-      title: 'Fullstack Development',
+      title: 'Frontend Development',
       description: 'End-to-end solutions combining React frontend with Node.js backend, RESTful/GraphQL APIs, and database integration.'
     },
     {

@@ -1,6 +1,6 @@
-# Senior Frontend Engineer Portfolio
+# Senior Frontend Developer Portfolio
 
-A modern, professional portfolio website for a Senior Frontend Engineer with 8+ years of experience. Built with React and inspired by modern portfolio designs.
+A modern, professional portfolio website for a Senior Frontend Developer with 8+ years of experience. Built with React and inspired by modern portfolio designs.
 
 ## Features
 

@@ -60,7 +60,7 @@ const Projects = () => {
 
   const categories = [
     { name: 'All', icon: <FaCode /> },
-    { name: 'Fullstack', icon: <FaServer /> },
+    { name: 'Frontend', icon: <FaServer /> },
     { name: 'Mobile', icon: <FaMobileAlt /> },
     { name: 'Blockchain', icon: <FaBitcoin /> },
     { name: 'AI/ML', icon: <FaBrain /> },
@@ -73,7 +73,7 @@ const Projects = () => {
       subtitle: 'Shopify E-commerce Platform',
       description: 'Modern e-commerce platform for Nothing tech products featuring innovative design, seamless shopping experience, product showcases, and integrated payment systems.',
       technologies: ['Shopify', 'Liquid', 'JavaScript', 'React', 'CSS3', 'Shopify API'],
-      categories: ['Fullstack'],
+      categories: ['Frontend'],
       image: shopifyImg,
       liveLink: 'https://my.nothing.tech/',
       githubLink: ''
@@ -83,7 +83,7 @@ const Projects = () => {
       subtitle: 'Web3 Gaming Identity System',
       description: 'Central profile system for Parallel.life gaming platform with pixel-perfect UI delivered across 3 phases. Advanced user authentication, profile customization, and enterprise-grade Web3 integration.',
       technologies: ['Django', 'PostgreSQL', 'Web3', 'Docker', 'GCP', 'Pug'],
-      categories: ['Blockchain', 'Fullstack', 'Game'],
+      categories: ['Blockchain', 'Frontend', 'Game'],
       image: echelonImg,
       liveLink: 'https://profile.echelon.io/',
       githubLink: ''
@@ -93,7 +93,7 @@ const Projects = () => {
       subtitle: 'E-commerce Platform',
       description: 'A full-featured e-commerce platform with product catalog, shopping cart, user authentication, payment processing, and admin dashboard.',
       technologies: ['React', 'Node.js', 'MongoDB', 'Express', 'Redux', 'Stripe'],
-      categories: ['Fullstack'],
+      categories: ['Frontend'],
       image: spokenImg,
       liveLink: 'https://www.spoken.io/',
       githubLink: ''
@@ -103,7 +103,7 @@ const Projects = () => {
       subtitle: 'AI Healthcare Platform',
       description: 'Advanced healthcare platform leveraging AI for medical diagnostics and patient management with AI-powered symptom checker and patient monitoring.',
       technologies: ['React', 'Node.js', 'Python', 'FastAPI', 'TensorFlow', 'PostgreSQL'],
-      categories: ['AI/ML', 'Fullstack'],
+      categories: ['AI/ML', 'Frontend'],
       image: nexusmdImg,
       liveLink: 'http://nexusmd.ai',
       githubLink: ''
@@ -113,17 +113,17 @@ const Projects = () => {
       subtitle: 'Blockchain Game',
       description: 'Blockchain-based gaming platform with NFT integration, decentralized economy, and immersive gameplay featuring character NFTs and in-game marketplace.',
       technologies: ['Solidity', 'Ethereum', 'Web3.js', 'React', 'Node.js', 'IPFS'],
-      categories: ['Blockchain', 'Game', 'Fullstack'],
+      categories: ['Blockchain', 'Game', 'Frontend'],
       image: sophiaverseImg,
       liveLink: 'https://www.sophiaverse.ai/',
       githubLink: ''
     },
     {
       title: 'GSAP Cocktail',
-      subtitle: 'Fullstack App',
+      subtitle: 'Frontend App',
       description: 'Interactive cocktail recipe application with smooth GSAP animations featuring cocktail discovery, recipe details, ingredient search, and user favorites.',
       technologies: ['React', 'GSAP', 'Node.js', 'MongoDB', 'Express', 'Tailwind CSS'],
-      categories: ['Fullstack'],
+      categories: ['Frontend'],
       image: gsapImg,
       liveLink: 'https://gsap-cocktail-six-snowy.vercel.app/',
       githubLink: 'https://github.com/luukogod/Gsap-Cocktail'
@@ -143,7 +143,7 @@ const Projects = () => {
       subtitle: 'SaaS Platform',
       description: 'Open-source SaaS platform with multi-tenant architecture, subscription management, and comprehensive admin dashboard for business applications.',
       technologies: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL', 'Stripe', 'Tailwind'],
-      categories: ['Fullstack'],
+      categories: ['Frontend'],
       image: openSaasImg,
       liveLink: 'https://opensaas.sh/',
       githubLink: 'https://github.com/luukogod/Open-SaaS'
@@ -163,7 +163,7 @@ const Projects = () => {
       subtitle: 'React App',
       description: 'Comprehensive healthcare management system for hospitals and clinics with patient management, appointment scheduling, and medical records.',
       technologies: ['React', 'Firebase', 'Node.js', 'Material-UI', 'Chart.js', 'Redux'],
-      categories: ['Fullstack'],
+      categories: ['Frontend'],
       image: aiHealthcareImg,
       liveLink: 'https://healthcare-service-react-app.web.app/',
       githubLink: 'https://github.com/luukogod/Healthcare-React-App'
@@ -173,7 +173,7 @@ const Projects = () => {
       subtitle: 'DeFi Protocol',
       description: 'Advanced DeFi protocol for automated portfolio management and liquidity provision with smart order routing and customizable pools.',
       technologies: ['Solidity', 'Ethereum', 'Hardhat', 'TypeScript', 'React', 'GraphQL'],
-      categories: ['Blockchain', 'Fullstack'],
+      categories: ['Blockchain', 'Frontend'],
       image: balancerImg,
       liveLink: 'https://balancer.fi/',
       githubLink: ''
@@ -255,7 +255,7 @@ const Projects = () => {
       subtitle: 'Static Link Manager',
       description: 'Self-hosted, zero-config link dashboard for teams. Beautiful, searchable, and deployable anywhere with static export.',
       technologies: ['Next.js', 'TypeScript', 'Tailwind CSS', 'shadcn/ui', 'Magic UI'],
-      categories: ['Fullstack'],
+      categories: ['Frontend'],
       image: linksbaseImg,
       websiteLink: 'https://demo.linksbase.app/',
       githubLink: 'https://github.com/luukogod/links-base'

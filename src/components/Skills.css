@@ -90,10 +90,11 @@
 /* Technical Grid - Top Row 3 columns */
 .technical-grid-3 {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.5rem;
   margin-bottom: 1.5rem;
-  width: 100%;
+  margin-left: 6.9rem;
+  width: 80%;
 }
 
 /* Technical Grid - Bottom Row 2 columns */
