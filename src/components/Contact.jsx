@@ -143,7 +143,7 @@ const Contact = () => {
               <FaGithub />
             </a>
             <a 
-              href="mailto:yudantararyan09@gmail.com"
+              href="mailto:saravananbalu2408@gmail.com"
               className="footer-social-icon"
               aria-label="Email"
             >
