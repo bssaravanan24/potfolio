@@ -81,7 +81,7 @@ const About = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.1 }}
             >
-              Senior Frontend Developer with <strong>6+ years</strong> of hands-on experience specializing in <strong>React</strong>, <strong>Next.js</strong>, and <strong>TypeScript</strong> and <strong>Node.js</strong> and <strong>Python</strong> for backend integration and end-to-end solution delivery.
+              Aspiring <strong>Frontend Developer </strong> with a strong foundation in <strong>HTML</strong>, <strong>CSS</strong>, and <strong>JavaScript</strong> and <strong>React.Js</strong>, passionate about creating responsive, interactive, and user-friendly web applications.
             </motion.p>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -89,7 +89,7 @@ const About = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              Successfully led frontend development in both <strong>startup</strong> and <strong>enterprise</strong> settings, driving the creation of robust UI systems and high-impact applications across multiple industries.
+              Skilled in building modern and responsive user interfaces using <strong>React.js</strong>, <strong>Bootstrap</strong>, and <strong>Tailwind CSS</strong>, with a good understanding of component-based architecture, reusable components, and frontend development best practices.
             </motion.p>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -97,7 +97,7 @@ const About = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.3 }}
             >
-              Highly skilled in modern frontend architectures, state management (Context API, Redux, Zustand), TypeScript, and advanced API integrations. Experienced in integrating and collaborating with backend systems and familiar with CI/CD workflows for streamlined deployments.
+             Familiar with backend integration using <strong>REST APIs</strong> and <strong>Node.js</strong>, database technologies such as <strong>MongoDB</strong> and <strong>MySQL</strong>, and cloud and deployment tools including <strong>Firebase</strong>, <strong>AWS</strong>, and <strong>CI/CD workflows</strong>.
             </motion.p>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -105,7 +105,7 @@ const About = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.4 }}
             >
-              Track record of leading development teams in Agile environments, architecting enterprise-grade UI solutions, and delivering applications that prioritize performance, accessibility, and outstanding user experience.
+              Enthusiastic about learning new technologies, solving real-world problems, and developing high-quality web experiences with a strong focus on performance, responsiveness, accessibility, and user experience.
             </motion.p>
           </div>
         </div>

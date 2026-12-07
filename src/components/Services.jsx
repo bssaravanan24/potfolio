@@ -15,32 +15,32 @@ const Services = () => {
     {
       icon: <SiReact />,
       title: 'React Development',
-      description: 'Building modern, responsive web applications with React, Next.js, TypeScript, and state management solutions for scalable enterprise systems.'
+      description: 'Building dynamic and interactive web applications using React.js, reusable components, React Hooks, and modern frontend development practices.'
     },
     {
       icon: <FaMobileAlt />,
-      title: 'React Native Apps',
-      description: 'Cross-platform iOS & Android mobile applications with React Native, delivering native performance and shared codebase efficiency.'
+      title: 'Responsive Web Design',
+      description: 'Creating mobile-friendly and responsive websites using HTML5, CSS3, Bootstrap, and Tailwind CSS to ensure seamless experiences across all devices.'
     },
     {
       icon: <SiNodedotjs />,
-      title: 'Frontend Development',
-      description: 'End-to-end solutions combining React frontend with Node.js backend, RESTful/GraphQL APIs, and database integration.'
+      title: 'UI Development',
+      description: 'Transforming design concepts into visually appealing and user-friendly interfaces with clean layouts, modern styling, and consistent design principles.'
     },
     {
       icon: <SiEthereum />,
-      title: 'Blockchain & Web3',
-      description: 'Decentralized applications (DApps), smart contracts, NFT marketplaces, and DeFi platforms using Ethereum and Solidity.'
+      title: 'JavaScript Development',
+      description: 'Developing interactive web experiences using JavaScript, DOM manipulation, event handling, and modern ES6+ features.'
     },
     {
       icon: <SiOpenai />,
-      title: 'AI Integration',
-      description: 'Integrating OpenAI GPT, machine learning models, and intelligent automation solutions into modern web and mobile applications.'
+      title: 'API Integration',
+      description: 'Integrating REST APIs into frontend applications to fetch, manage, and display dynamic data while ensuring smooth communication with backend services.'
     },
     {
       icon: <SiGraphql />,
-      title: 'API Development',
-      description: 'RESTful and GraphQL API design and implementation with Node.js, Python, scalable architecture, and comprehensive documentation.'
+      title: 'Firebase & Deployment',
+      description: 'Working with Firebase for backend services and authentication, with basic knowledge of AWS and CI/CD workflows for application deployment.'
     }
   ]
 
@@ -64,7 +64,7 @@ const Services = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
-          Specialized in scalable web and mobile development using React, React Native, and full-stack architectures from design through deployment. </motion.p>
+          Specialized in creating modern, responsive, and user-friendly web interfaces using <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong>, and <strong>React.js</strong>, focusing on clean UI design, reusable components, and seamless user experiences. </motion.p>
         <div className="services-grid">
           {services.map((service, index) => (
             <motion.div
